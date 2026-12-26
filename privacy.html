@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Semavi — Privacy Policy / Политика конфиденциальности</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #171a21;
+      --text: #e8ecf1;
+      --muted: #9aa4b2;
+      --accent: #4f8cff;
+      --border: #262b36;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f7f9;
+        --card: #ffffff;
+        --text: #161a20;
+        --muted: #5a6472;
+        --accent: #2563eb;
+        --border: #e2e6ec;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 56px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px 36px;
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+    .brand { font-size: 1.15rem; font-weight: 700; letter-spacing: -0.01em; }
+    .lang-switch { display: flex; gap: 8px; }
+    .lang-btn {
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+    h1 { font-size: 1.6rem; margin: 0 0 6px; line-height: 1.25; }
+    .updated { color: var(--muted); font-size: 0.9rem; margin: 0 0 22px; }
+    h2 { font-size: 1.12rem; margin: 24px 0 8px; }
+    p, li { font-size: 0.98rem; }
+    ul { padding-left: 20px; margin: 8px 0 12px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .summary-box {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 16px 0 22px;
+      background: rgba(79, 140, 255, 0.06);
+    }
+    .lang-section { display: none; }
+    .lang-section.active { display: block; }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="topbar">
+      <div class="brand">Semavi · InLi Labs</div>
+      <div class="lang-switch" role="tablist" aria-label="Language">
+        <button class="lang-btn active" id="btn-en" onclick="setLang('en')" type="button">English</button>
+        <button class="lang-btn" id="btn-ru" onclick="setLang('ru')" type="button">Русский</button>
+      </div>
+    </div>
+
+    <section id="lang-en" class="lang-section active" lang="en">
+      <h1>Privacy Policy — Semavi</h1>
+      <p class="updated">Effective date: December 26, 2026 · Developer: InLi Labs</p>
+
+      <div class="summary-box">
+        <strong>Short version:</strong> Semavi is an offline-first voice and text translator. Your speech, microphone audio, translations, conversation history, and personal dictionary are processed and stored <strong>exclusively on your device</strong>. We do not collect, transmit, sell, or share your personal data.
+      </div>
+
+      <h2>1. Data Processed On-Device Only</h2>
+      <ul>
+        <li><strong>Microphone &amp; Voice Audio:</strong> Used solely for real-time speech recognition on your device. Raw audio is processed in memory and is never uploaded to any external server.</li>
+        <li><strong>Text &amp; Translations:</strong> All speech recognition, neural translation, and text-to-speech synthesis run locally on your device.</li>
+        <li><strong>Conversation History &amp; Personal Dictionary:</strong> Saved locally in the app's private device storage so you can review past dialogues and saved phrases. You can delete individual items or clear all history at any time inside the app, or remove all local data by uninstalling Semavi.</li>
+      </ul>
+
+      <h2>2. Network Access</h2>
+      <p>Semavi does not require an internet connection for translation. Network access is used only in two strictly limited cases:</p>
+      <ul>
+        <li><strong>Downloading Offline AI Models:</strong> When you choose to download language packs or optional voice models, the app downloads static model files from our content delivery mirror (Cloudflare R2) or public model repositories (Hugging Face / GitHub). No speech, text, or user account data is sent during these downloads.</li>
+        <li><strong>App Store Purchases:</strong> If you unlock Semavi Pro via a one-time in-app purchase, the transaction is handled directly by Google Play, Huawei AppGallery, or Apple App Store under their respective privacy policies. InLi Labs does not receive or store your payment card or billing details.</li>
+      </ul>
+
+      <h2>3. No Accounts, No Ads, No Analytics Trackers</h2>
+      <p>Semavi does not require registration or sign-in, displays no third-party advertising, and includes no third-party behavioral analytics or tracking SDKs.</p>
+
+      <h2>4. Permissions</h2>
+      <ul>
+        <li><strong>Microphone (<code>RECORD_AUDIO</code>):</strong> Required for voice translation and voice dictation. Requested only when you use voice features.</li>
+        <li><strong>Internet (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used solely to download offline language models and verify store purchases.</li>
+      </ul>
+
+      <h2>5. Children's Privacy</h2>
+      <p>Semavi does not knowingly collect personal information from anyone, including children under the age of 13 (or the applicable age of digital consent in your jurisdiction).</p>
+
+      <h2>6. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy if app features or store requirements change. The latest version will always be published at this URL with the updated effective date.</p>
+
+      <h2>7. Contact</h2>
+      <p>If you have any questions about this Privacy Policy, please contact InLi Labs at <a href="mailto:support.inlilabs@gmail.com">support.inlilabs@gmail.com</a>.</p>
+    </section>
+
+    <section id="lang-ru" class="lang-section" lang="ru">
+      <h1>Политика конфиденциальности — Semavi</h1>
+      <p class="updated">Дата вступления в силу: 26 декабря 2026 г. · Разработчик: InLi Labs</p>
+
+      <div class="summary-box">
+        <strong>Коротко:</strong> Semavi — это офлайн-переводчик речи и текста. Ваш голос, аудио с микрофона, переводы, история диалогов и личный словарь обрабатываются и хранятся <strong>исключительно на вашем устройстве</strong>. Мы не собираем, не передаём, не продаём и не передаём третьим лицам ваши персональные данные.
+      </div>
+
+      <h2>1. Данные, обрабатываемые только на устройстве</h2>
+      <ul>
+        <li><strong>Микрофон и голос:</strong> используются исключительно для распознавания речи в реальном времени на вашем устройстве. Аудиопоток обрабатывается в оперативной памяти и никогда не отправляется на внешние серверы.</li>
+        <li><strong>Текст и переводы:</strong> распознавание речи, нейросетевой перевод и синтез речи выполняются полностью локально.</li>
+        <li><strong>История диалогов и личный словарь:</strong> сохраняются в локальном защищённом хранилище приложения на вашем устройстве. Вы можете удалить отдельные записи или всю историю в любой момент внутри приложения, а также полностью очистить данные удалением приложения.</li>
+      </ul>
+
+      <h2>2. Использование интернета</h2>
+      <p>Для работы переводчика интернет не требуется. Сетевой доступ используется только в двух ограниченных случаях:</p>
+      <ul>
+        <li><strong>Загрузка офлайн-моделей:</strong> когда вы сами запускаете скачивание языковых пакетов или дополнительных голосов, приложение загружает статические файлы моделей с нашего CDN-зеркала (Cloudflare R2) либо из публичных репозиториев моделей (Hugging Face / GitHub). Никакие голосовые записи, тексты или данные пользователя при этом не передаются.</li>
+        <li><strong>Покупки в магазине приложений:</strong> при разовой покупке Semavi Pro платёж обрабатывается напрямую через Google Play, Huawei AppGallery или Apple App Store в соответствии с их политиками конфиденциальности. InLi Labs не получает и не хранит данные ваших банковских карт.</li>
+      </ul>
+
+      <h2>3. Без аккаунтов, рекламы и трекеров</h2>
+      <p>Semavi не требует регистрации или входа в аккаунт, не показывает рекламу и не содержит сторонних рекламных или аналитических трекеров.</p>
+
+      <h2>4. Разрешения приложения</h2>
+      <ul>
+        <li><strong>Микрофон (<code>RECORD_AUDIO</code>):</strong> необходим для голосового перевода и голосовой диктовки. Запрашивается только при использовании голосовых функций.</li>
+        <li><strong>Интернет (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> используется только для скачивания офлайн-моделей и подтверждения покупок в магазине приложений.</li>
+      </ul>
+
+      <h2>5. Конфиденциальность детей</h2>
+      <p>Приложение не собирает персональные данные пользователей любого возраста, включая детей младше 13 лет (или иного возраста, установленного местным законодательством).</p>
+
+      <h2>6. Изменения политики</h2>
+      <p>Мы можем обновлять данную Политику конфиденциальности при изменении функциональности приложения или требований магазинов приложений. Актуальная версия всегда доступна по этому адресу с указанием даты обновления.</p>
+
+      <h2>7. Контакты</h2>
+      <p>По всем вопросам, связанным с конфиденциальностью, свяжитесь с InLi Labs по адресу <a href="mailto:support.inlilabs@gmail.com">support.inlilabs@gmail.com</a>.</p>
+    </section>
+
+    <footer>
+      © 2026 InLi Labs · Semavi Offline Translator
+    </footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('lang-en').classList.toggle('active', lang === 'en');
+      document.getElementById('lang-ru').classList.toggle('active', lang === 'ru');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-ru').classList.toggle('active', lang === 'ru');
+    }
+    if ((navigator.language || '').toLowerCase().startsWith('ru')) {
+      setLang('ru');
+    }
+  </script>
+</body>
+</html>
